@@ -19,4 +19,4 @@ Software engineer in Vienna, Austria, and independent AI researcher. MSc in Arti
 
 ### Links
 
-[LinkedIn](https://www.linkedin.com/in/miiladshabanii/) · [Medium](https://medium.com/@msh9005) · [ORCID](https://orcid.org/0009-0002-0721-5103)
+[LinkedIn](https://www.linkedin.com/in/miiladshabanii/) · [Medium](https://medium.com/@miiladshabanii) · [ORCID](https://orcid.org/0009-0002-0721-5103)
