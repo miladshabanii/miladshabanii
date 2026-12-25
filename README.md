@@ -5,18 +5,18 @@ Software engineer in Vienna, Austria, and independent AI researcher. MSc in Arti
 ### Research
 
 **Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?** (2026, preprint)
-[Paper](https://doi.org/10.5281/zenodo.25291537) · [Code and data](https://github.com/milad9005/coding-agent-variance)
+[Paper](https://doi.org/10.5281/zenodo.25291537) · [Code and data](https://github.com/miladshabanii/coding-agent-variance)
 
 **Two small tests: can a language model find a changed law?** (2026)
-[Code, model answers and results](https://github.com/milad9005/llm-hidden-law-tests)
+[Code, model answers and results](https://github.com/miladshabanii/llm-hidden-law-tests)
 
 ### Projects
 
-- [ui-witness](https://github.com/milad9005/ui-witness): a second witness for AI agents that test mobile apps. It records what each action changed on the screen, including things that appear and disappear before a screenshot is taken.
-- [rag-from-scratch](https://github.com/milad9005/rag-from-scratch): a retrieval-augmented generation system built from scratch, stage by stage, that answers questions about Python PEPs with cited sources.
-- [nn-teaching-studio](https://github.com/milad9005/nn-teaching-studio): an interactive, bilingual (English and Persian) studio that teaches how neural networks learn, from first principles.
-- [ntfs-photo-tools](https://github.com/milad9005/ntfs-photo-tools): macOS tools to keep a photo library on an NTFS drive without macFUSE.
+- [ui-witness](https://github.com/miladshabanii/ui-witness): a second witness for AI agents that test mobile apps. It records what each action changed on the screen, including things that appear and disappear before a screenshot is taken.
+- [rag-from-scratch](https://github.com/miladshabanii/rag-from-scratch): a retrieval-augmented generation system built from scratch, stage by stage, that answers questions about Python PEPs with cited sources.
+- [nn-teaching-studio](https://github.com/miladshabanii/nn-teaching-studio): an interactive, bilingual (English and Persian) studio that teaches how neural networks learn, from first principles.
+- [ntfs-photo-tools](https://github.com/miladshabanii/ntfs-photo-tools): macOS tools to keep a photo library on an NTFS drive without macFUSE.
 
 ### Links
 
-[LinkedIn](https://www.linkedin.com/in/miiladshabanii/) · [Medium](https://medium.com/@miiladshabanii) · [ORCID](https://orcid.org/0009-0002-0721-5103)
+[LinkedIn](https://www.linkedin.com/in/miladshabanii/) · [Medium](https://medium.com/@miladshabanii) · [ORCID](https://orcid.org/0009-0002-0721-5103)
