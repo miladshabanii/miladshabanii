@@ -5,7 +5,7 @@ Software engineer in Vienna, Austria, and independent AI researcher. MSc in Arti
 ### Research
 
 **Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?** (2026, preprint)
-[Paper](https://doi.org/10.5281/zenodo.25291537) · [Code and data](https://github.com/miladshabanii/coding-agent-variance)
+[arXiv](https://arxiv.org/abs/2612.47484) · [Zenodo](https://doi.org/10.5281/zenodo.25291537) · [Code and data](https://github.com/miladshabanii/coding-agent-variance)
 
 **Two small tests: can a language model find a changed law?** (2026)
 [Code, model answers and results](https://github.com/miladshabanii/llm-hidden-law-tests)
